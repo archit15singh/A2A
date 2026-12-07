@@ -59,6 +59,12 @@ decide whether an agent fits a task, how to structure requests, and how to
 communicate securely. The card lists identity, service endpoint (URL), A2A
 capabilities, authentication requirements, and skills.
 
+An **agent skill** describes a capability the agent advertises, such as
+summarizing a document. Each skill has an ID, a name, a description, and tags.
+It can also include example prompts and specify input and output media types
+that override the card's defaults for that skill. Clients can use this
+information to decide whether the agent can handle their request.
+
 ## Messages and Parts
 
 A message represents a single turn of communication between a client and an
